@@ -25,3 +25,9 @@ The layout of the Log Explorer is shown below.
 5. Below the search and visualization options, the Timeline Graph displays the count of log events. You can hover over the bars in the graph to see the count indicated by each bar, and you can highlight a region of this graph to focus on that time range.
 6. On the right side above the Log List, you have export and column display options.
 7. In the top left, you can open Views for the list of saved views. These are search queries and time ranges that you have saved for future reference.
+
+### Tags vs Attributes
+
+Tags are key:value pairs that are assigned at the host or container level to provide metadata about the logs. Examples include env:prod, service:webstore, and app:rails-storefront.
+
+Attributes are details that Datadog extracts from your logs during ingestion and processing. Attributes are listed in JSON format below the Event Attributes tab in the Log Details. They also have a key:value pair format. Examples include action:checkout, http.method:POST, and network.bytes_written:1024.
