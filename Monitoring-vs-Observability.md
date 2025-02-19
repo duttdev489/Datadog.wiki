@@ -37,11 +37,11 @@ Used to track the time spent by an application processing a request and the stat
 
 ## What do we Monitor?
 
-* **Performance**
+**1. Performance**
 >  By watching performance we can watch how our architecture and applications are using the resources that are available.
 
-  **Security**
+**2. Security**
 >  Is something going wrong in our environment? Creating monitors around security metrics can stop incidents in their tracks.
 
-* **Usage**
+**3. Usage**
 > What are user doing in our environment? Are they interacting with our products?
