@@ -109,8 +109,10 @@ Almost everything generate logs
 
 **1. Microservices**
 > As businesses migrate away from Monolithic architecture, tracing is needed to figure out what all of the microservices are up to.
+
 **2. Optimization**
 > Tracing allows you to optimize the performance of your applications by identifying bottlenecks in the calls being made.
+
 **3. Troubleshooting**
 > When something goes wrong we need insight into the actual application code. This can assist us in tracking down errors with the code.
 
