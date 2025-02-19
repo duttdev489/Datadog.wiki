@@ -63,4 +63,16 @@ Attributes are details that Datadog extracts from your logs during ingestion and
 ### Search text - prod*
 * Description - Searches all log messages for strings that starts with prod
 
-
+## Operator
+### AND 
+* Description - Intersection: both terms are in the selected events
+* Example - "authentication AND failure"
+### OR
+* Description - Union: either term is contained in the selected events
+* Example - "authentication OR password"
+### -
+* Description - Exclusion: the following term is NOT in the event (apply to each individual raw text search)
+* Example - "authentication AND -password"
+### sequence
+* Description - group of words surrounded by double quotes
+* Example - "hello world"
