@@ -14,6 +14,12 @@ Used to track the time spent by an application processing a request and the stat
 ## What is a metrics?
 * numerical values that can track anything about your environment over time, from latency to error rates to user signups.
 ### Reason to collect Metrics
+
 **1. Baseline for Operation**
+* Metrics can tell us what normal looks like for our applications. Without metrics, we are stuck guessing what's going on.
+
 **2. Reactive Responses**
+* Using metrics we don't have to wait until a customer reports an outage. We can react to issues in our environment before they snowball.
+
 **3. Proactive Responses**
+* Why wait for something to go wrong? By looking at metrics can get ahead of problem before they happen.
