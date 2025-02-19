@@ -31,3 +31,19 @@ The layout of the Log Explorer is shown below.
 Tags are key:value pairs that are assigned at the host or container level to provide metadata about the logs. Examples include env:prod, service:webstore, and app:rails-storefront.
 
 Attributes are details that Datadog extracts from your logs during ingestion and processing. Attributes are listed in JSON format below the Event Attributes tab in the Log Details. They also have a key:value pair format. Examples include action:checkout, http.method:POST, and network.bytes_written:1024.
+
+
+## Syntax Basics
+
+### Tag 
+* format -  key :value 
+* example - service: weblogic
+### attribute
+* format - @key:value
+* example - @http.method: POST
+### single term
+* format - word
+* example - Response
+### sequence
+* format - group of words surrounded by double quotes
+* example: "Response Fetched"
