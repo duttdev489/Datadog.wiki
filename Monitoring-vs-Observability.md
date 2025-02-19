@@ -76,3 +76,21 @@ Used to track the time spent by an application processing a request and the stat
 * Alerting
 * Personal history
 
+## What kind of services generate logs?
+* Servers
+* Containers
+* Cloud Services
+* Mobile/IOT Devices
+* Web Browsers
+* Serverless function
+
+Almost everything generate logs
+
+## How long  do we store logs?
+
+1. Compliance
+> Standard that the business is held to might dictate how long your logs need to be stored.
+2. Usefulness
+> Some logs are more useful than others. It's up to you to decide which logs need to be stored for whatever length of time is useful to you.
+3. Cost
+> Storage costs money. Depending on the services you're using, you'll want to keep in mind your budget when deciding on storage length.
