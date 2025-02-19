@@ -50,3 +50,6 @@ Used to track the time spent by an application processing a request and the stat
 
 > Alerts are simply setting a threshold in a monitor. When that threshold is breached, a notification is sent to the designated recipient.
 
+## Alert Fatigue
+
+> Alert Fatigue arises from over alerting. It's important to only alert team members when something actionable needs to be done.
