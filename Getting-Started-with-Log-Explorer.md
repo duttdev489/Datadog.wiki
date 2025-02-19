@@ -69,7 +69,7 @@ Attributes are details that Datadog extracts from your logs during ingestion and
 * Example - "authentication AND failure"
 ### OR
 * Description - Union: either term is contained in the selected events
-* Example - "authentication OR password"
+* Example - "authentication OR password" , service:(store-ads OR store-discounts) 
 ### -
 * Description - Exclusion: the following term is NOT in the event (apply to each individual raw text search)
 * Example - "authentication AND -password"
