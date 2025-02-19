@@ -47,3 +47,20 @@ Attributes are details that Datadog extracts from your logs during ingestion and
 ### sequence
 * format - group of words surrounded by double quotes
 * example: "Response Fetched"
+
+## Full-text searches
+
+### Search text -  *:prod
+* Description - Searches all log attributes ( tag ) with the value prod
+### Search text - *:prod*
+* Description - Searches all log attributes ( tag ) for strings that starts with prod
+### Search text - *:"product inventory"
+* Description - Searches all log attributes (attributes )   with the value "product-inventory"
+* example : @inventory.message:"Item low. Check product inventory." and @task.name:"Update product inventory"
+### Search text - prod
+* Description - Searches only the log message for the term prod
+
+### Search text - prod*
+* Description - Searches all log messages for strings that starts with prod
+
+
