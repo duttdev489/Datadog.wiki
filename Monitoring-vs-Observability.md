@@ -68,3 +68,11 @@ Used to track the time spent by an application processing a request and the stat
 3. Security/Audit
 > This is priority for businesses. Logs are needed to demonstrate that only authorized activities are going on inside of a system.
 
+## Practical uses for Logs
+
+* Troubleshooting
+* Auditing
+* Monitoring
+* Alerting
+* Personal history
+
