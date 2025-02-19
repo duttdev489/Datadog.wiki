@@ -13,3 +13,7 @@ Used to track the time spent by an application processing a request and the stat
 
 ## What is a metrics?
 * numerical values that can track anything about your environment over time, from latency to error rates to user signups.
+### Reason to collect Metrics
+**1. Baseline for Operation**
+**2. Reactive Responses**
+**3. Proactive Responses**
