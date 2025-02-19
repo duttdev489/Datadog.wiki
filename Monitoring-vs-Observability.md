@@ -45,3 +45,8 @@ Used to track the time spent by an application processing a request and the stat
 
 **3. Usage**
 > What are user doing in our environment? Are they interacting with our products?
+
+## Whom do we Alert?
+
+> Alerts are simply setting a threshold in a monitor. When that threshold is breached, a notification is sent to the designated recipient.
+
