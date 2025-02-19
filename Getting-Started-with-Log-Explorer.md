@@ -78,3 +78,10 @@ Attributes are details that Datadog extracts from your logs during ingestion and
 * Example - "hello world"
 
 ## Facet and Measures
+
+You must convert tags and attributes into facets and measures in Log Explorer in order to use them to query logs in the following:
+
+*  Log Analytics (Aggregations)
+*  Log Monitors
+*  Dashboards
+*  Notebooks
