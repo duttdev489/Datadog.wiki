@@ -85,3 +85,16 @@ You must convert tags and attributes into facets and measures in Log Explorer in
 *  Log Monitors
 *  Dashboards
 *  Notebooks
+
+# Visualizations
+
+## Timeseries
+* Graph of the counts of logs or statistics for a single measure over a selected time frame based on the search query. You can optionally split by up to three available facets
+## Top List
+* List of the top values of counts or statistics based on a search query over the selected time frame. 
+## Table
+* List of the counts or statistics based on a search query over the selected time frame. 
+## Tree Map
+* Organize and display data in nested rectangles to show percentage as a whole. 
+## Pie Chart
+* Organize and graph data as a percentage of a whole. 
