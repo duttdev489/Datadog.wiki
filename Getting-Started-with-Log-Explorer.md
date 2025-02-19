@@ -98,3 +98,15 @@ You must convert tags and attributes into facets and measures in Log Explorer in
 * Organize and display data in nested rectangles to show percentage as a whole. 
 ## Pie Chart
 * Organize and graph data as a percentage of a whole. 
+
+
+
+**Event Attribute** lists all attributes from that log that were either in JSON format when the log was ingested or were parsed from the log during processing after ingestion.
+
+**Trace **shows the trace associated with the log, if log and trace correlation is configured. From here, you have the option to View Trace in APM.
+
+**Metrics **displays Host and Container metrics associated with the logs. If you click any graph, you'll see options to view related data and dashboards in Datadog.
+
+**Processes** are related processes running on the host and container.
+
+
