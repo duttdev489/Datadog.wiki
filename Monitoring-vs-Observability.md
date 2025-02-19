@@ -10,3 +10,6 @@
 * A file contained time stamped information about usage of the system
 ### Traces
 Used to track the time spent by an application processing a request and the status of this request.
+
+## What is a metrics?
+* numerical values that can track anything about your environment over time, from latency to error rates to user signups.
