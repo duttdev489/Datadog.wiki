@@ -31,7 +31,7 @@ Used to track the time spent by an application processing a request and the stat
 * Happy customers and management
 
 
-# What is a Monitoring?
+# What is Monitoring?
 * Monitoring is the act of paying attention to the patterns that your metrics are telling you.
 * Its about analyzing your data and acting on it.
 
