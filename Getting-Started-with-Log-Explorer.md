@@ -110,3 +110,10 @@ You must convert tags and attributes into facets and measures in Log Explorer in
 **Processes** are related processes running on the host and container.
 
 
+To learn how to set up monitors with logs, use error tracking, generate metrics, and display log-based data in dashboards, take the [Track Logs for Alerting and Investigations](https://learn.datadoghq.com/courses/log-investigations) course.
+
+To learn how to start processing logs to extract attributes and enrich logs details so that you can query logs from all of your sources, take the [Process Logs Out of the Box with Integration Pipelines](https://learn.datadoghq.com/courses/integration-pipelines) course.
+
+Additional resources
+The Datadog [documentation](https://docs.datadoghq.com/logs/), [blog](https://www.datadoghq.com/blog/), and [YouTube channel](https://www.youtube.com/@DatadogHQ/search?query=logs) are rich resources that can help you learn more about Datadog.
+
