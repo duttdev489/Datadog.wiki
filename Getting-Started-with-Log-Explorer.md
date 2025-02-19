@@ -16,4 +16,12 @@ Datadog decouples [Log Ingestion](https://docs.datadoghq.com/logs/log_collection
 
 In the Live Search tab (shown below), you can query near real-time ingested logs and view log details. Ingested logs can be used for Watchdog (automated) Insights, Error Tracking, generating metrics, and Cloud SIEM detection rules.
 
+The layout of the Log Explorer is shown below.
 
+1. In the center, you'll see the streaming list of log events or the visualization for an aggregation of log events.
+2. Near the top, there is a search field to filter log data and "Group into" options to aggregate and visualize log events.
+3. On the left is the facets list. Facets are tags and attributes that can be used to query and analyze your log events.
+4. In the top right, you can use the time picker to set the desired time range over which you're viewing the log data.
+5. Below the search and visualization options, the Timeline Graph displays the count of log events. You can hover over the bars in the graph to see the count indicated by each bar, and you can highlight a region of this graph to focus on that time range.
+6. On the right side above the Log List, you have export and column display options.
+7. In the top left, you can open Views for the list of saved views. These are search queries and time ranges that you have saved for future reference.
