@@ -94,3 +94,24 @@ Almost everything generate logs
 > Some logs are more useful than others. It's up to you to decide which logs need to be stored for whatever length of time is useful to you.
 3. Cost
 > Storage costs money. Depending on the services you're using, you'll want to keep in mind your budget when deciding on storage length.
+
+# Using Datadog to logging
+
+
+# Traces
+## What is a Trace?
+> A trace is used to track the time spent by the application processing a request along with the execution path taken.
+
+## What is a Span?
+> Individual unit of work that code is doing.
+
+## Why do we collect traces?
+
+**1. Microservices**
+> As businesses migrate away from Monolithic architecture, tracing is needed to figure out what all of the microservices are up to.
+**2. Optimization**
+> Tracing allows you to optimize the performance of your applications by identifying bottlenecks in the calls being made.
+**3. Troubleshooting**
+> When something goes wrong we need insight into the actual application code. This can assist us in tracking down errors with the code.
+
+
