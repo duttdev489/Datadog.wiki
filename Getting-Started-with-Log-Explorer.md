@@ -76,3 +76,5 @@ Attributes are details that Datadog extracts from your logs during ingestion and
 ### sequence
 * Description - group of words surrounded by double quotes
 * Example - "hello world"
+
+## Facet and Measures
