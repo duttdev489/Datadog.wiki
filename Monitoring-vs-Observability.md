@@ -23,3 +23,9 @@ Used to track the time spent by an application processing a request and the stat
 
 **3. Proactive Responses**
 * Why wait for something to go wrong? By looking at metrics can get ahead of problem before they happen.
+
+## What does this matter?
+
+* Spend less money
+* Less outages and reduced ticket count
+* Happy customers and management
